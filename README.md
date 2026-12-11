@@ -112,10 +112,3 @@ Run these in order in the same R session, because each script uses objects creat
 
 AI tools were used to help write and debug some of the code. Those scripts carry an `# AI-assisted` comment with the tool and date. The full AI Usage Declaration is in the technical report.
 
-## Team
-
-| Name | Matric no. | Role |
-|---|---|---|
-| Niqril Faizran Amril | _fill in_ | Database Architect (MySQL storage, SQL scripts, README) |
-| _fill in_ | _fill in_ | _fill in_ |
-| _fill in_ | _fill in_ | _fill in_ |
